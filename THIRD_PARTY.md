@@ -2,8 +2,15 @@
 
 | Component | Used for | Licence |
 |---|---|---|
-| [MediaPipe](https://github.com/google-ai-edge/mediapipe) | Hand landmark detection on the iPhone | Apache 2.0 |
-| [OpenVR SDK](https://github.com/ValveSoftware/openvr) | SteamVR driver interface and hand simulation sample, © Valve Corporation | [BSD 3-Clause](licenses/openvr.txt) |
-| [FFmpeg](https://ffmpeg.org) | Fallback video encoder in the PC app (GPL build, run as a separate program) | GPL v3 |
+| [WebXR generic hand](https://github.com/immersive-web/webxr-input-profiles) | Hand model, smoothed for this app | [MIT](licenses/webxr-hand.txt) |
+| [MediaPipe](https://github.com/google-ai-edge/mediapipe) | Hand tracking | [Apache 2.0](licenses/mediapipe.txt) |
+| [OpenVR](https://github.com/ValveSoftware/openvr) | SteamVR driver | [BSD 3-Clause](licenses/openvr.txt) |
+| NVIDIA Video Codec header | Video encoding | [MIT](licenses/nvenc.txt) |
+| [FFmpeg](https://ffmpeg.org) | Backup video encoder in the PC app | [GPL v3](licenses/ffmpeg-gpl3.txt) |
 
-All trademarks belong to their owners.
+## FFmpeg source
+
+The PC app includes an unmodified `ffmpeg.exe`, run as a separate program. It is version `N-130566-g43ba638651-20261222`, the `win64-gpl` build by BtbN.
+
+- FFmpeg source: https://github.com/FFmpeg/FFmpeg/tree/43ba638651
+- Build scripts, with the sources of the libraries inside it: https://github.com/BtbN/FFmpeg-Builds
